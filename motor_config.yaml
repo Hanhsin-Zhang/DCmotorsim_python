@@ -1,0 +1,19 @@
+Load:
+  BL: 0.01
+  JL: 0.05
+  TL: 0.0
+Motor:
+  Bm: 8.53e-07
+  Jm: 1.0e-06
+  Ke: 0.0057
+  Kt: 0.0048
+  L: 0.00578
+  R: 1.58
+  U: 9.0
+Simulation:
+  max_step: 0.001
+  t_end: 10
+Transmission:
+  Jg: 5.0e-8
+  N: 100.0
+  eta: 0.8
